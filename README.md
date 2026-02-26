@@ -1,13 +1,29 @@
-### 👋 Hi, I'm Farzaneh
+## 👋 Hi, I'm Farzaneh
 
-I'm an aspiring backend developer, currently on a 9-month structured journey to master core web technologies, Git, and backend frameworks like Node.js and Express.
+Backend-focused developer currently building a production-oriented eCommerce API using Node.js and Express.
 
-💻 Current focus:
-- HTML, CSS, Responsive Design
-- Git & GitHub (workflow and version control)
-- JavaScript fundamentals
-- Building a strong developer profile on LinkedIn & GitHub
+Previously worked as an Android Developer (2015–2017), now transitioning into backend development with a strong focus on clean architecture, authentication systems, and scalable API design.
+
+---
+
+### 🚀 Current Focus
+
+- Node.js & Express
+- RESTful API design
+- JWT Authentication & RBAC
+- MongoDB & Mongoose
+- Writing clean, modular, and testable code
+
+---
+
+### 🛠 Tech Stack
+
+**Backend:** Node.js, Express  
+**Database:** MongoDB  
+**Tools:** Git, GitHub, Postman  
+**Previous Experience:** Android (Java)
+
+---
 
 📍 Based in Shiraz, Iran  
-📫 Let’s connect on [LinkedIn](https://linkedin.com/in/farzaneh-absalan-37a31355)
-
+🔗 LinkedIn: https://www.linkedin.com/in/farzaneh-absalan
